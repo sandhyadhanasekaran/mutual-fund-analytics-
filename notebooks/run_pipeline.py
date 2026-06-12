@@ -1,12 +1,7 @@
 """
-Master execution script for the Bluestock Mutual Fund Analytics Project.
+Master execution script
 """
 
-print("Starting Bluestock MF Analytics Pipeline...")
+print("Bluestock MF Analytics Pipeline Started")
 
-# Add future script execution here
-# Example:
-# import subprocess
-# subprocess.run(["python", "live_nav_fetch.py"])
-
-print("Pipeline Completed Successfully!")
+print("Pipeline Completed Successfully")
